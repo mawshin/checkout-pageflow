@@ -12,29 +12,29 @@
   "license": "ISC",
   "homepage": "index.html",
   "devDependencies": {
-    "browser-sync": "^2.11.0",
-    "del": "^2.2.0",
-    "gulp": "^3.9.0",
-    "gulp-autoprefixer": "^3.1.0",
-    "gulp-cache": "^0.4.5",
-    "gulp-clean": "^0.3.2",
-    "gulp-clean-css": "^3.0.4",
-    "gulp-concat": "^2.6.0",
-    "gulp-newer": "^1.1.0",
-    "gulp-postcss": "^6.1.0",
-    "gulp-rename": "^1.2.2",
-    "gulp-sass": "^3.1.0",
-    "gulp-sourcemaps": "^2.6.0",
-    "gulp-uglify": "^2.1.2",
-    "merge-stream": "^1.0.1",
-    "path": "^0.12.7",
-    "postcss-reporter": "^3.0.0",
-    "postcss-scss": "^0.4.1",
-    "stylelint": "^7.10.1",
-    "susy": "^2.2.12",
-    "typi": "^3.1.0"
+    "@stylistic/stylelint-plugin": "^6.0.2",
+    "browser-sync": "^3.0.4",
+    "del": "^9.0.1",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
+    "gulp-changed": "^5.0.4",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-uglify": "^3.0.2",
+    "postcss": "^8.5.35",
+    "postcss-reporter": "^7.1.0",
+    "postcss-scss": "^4.0.9",
+    "sass": "^1.109.0",
+    "stylelint": "^18.2.0",
+    "susy": "^2.2.14",
+    "typi": "^3.2.0"
   },
   "dependencies": {
     "sassy-inputs": "^1.0.6"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
